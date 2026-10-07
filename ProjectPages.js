@@ -373,7 +373,7 @@ function delay(time) {
 }
 
 $(document).ready(function(){
-  $(document).click(function(e){
+  $(document).mousedown(function(e){
       if ($(e.target).is('#popUp,#popUp *')) {
           return;
       }
