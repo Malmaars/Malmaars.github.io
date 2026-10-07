@@ -62,7 +62,7 @@ class OrbitingPlanet
   OrbitPlanet() {
 
       //I can make something orbit by fetching the center. I can determine position by its radians
-      var orbitOffset = $("#solarsystem").position() + this.orbitingRef.position();
+      var orbitOffset = this.orbitingRef.position();
       var orbitOffsetInVw = {
         left: (orbitOffset.left / $(window).width()) * 100,
         top: (orbitOffset.top / $(window).width()) * 100
@@ -87,9 +87,8 @@ class OrbitingPlanet
       var yPos = Math.sin(radians);
 
       //add the offset of the center and add the new distance from it
-      //I don't know why, but I need to do -1 here???
-      xPos += orbitCenter.x + xPos * (distance - 1);
-      yPos += orbitCenter.y + yPos * (distance - 1);
+      xPos = orbitCenter.x + xPos * (distance);
+      yPos = orbitCenter.y + yPos * (distance);
 
       return new vector2(xPos, yPos);
   }

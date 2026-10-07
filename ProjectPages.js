@@ -406,7 +406,7 @@ function isMobileDevice() {
 }
 
 preload(
-  "images/Projects/THROWBOT_20title_20screen.jpg","images/Projects/ThrowBotScreenshot.jpg",/* "images/Projects/ThrowBotGameplay.gif", */"images/Projects/Cinematic_20Frame_203.jpg",
+  "images/Projects/THROWBOT_20title_20screen.jpg","images/Projects/ThrowBotScreenshot.png",/* "images/Projects/ThrowBotGameplay.gif", */"images/Projects/Cinematic_20Frame_203.jpg",
   "images/Projects/AntInferno.png",/* "images/Projects/GunFile.gif", */"images/Projects/GunFile2.png","images/Projects/GunFile3.png",
   /* "images/Projects/Energizer.gif", */"images/Projects/Energizer2.png","images/Projects/Energizer3.png","images/Projects/Energizer4.png",
   "images/Projects/PackCheck1.jpg","images/Projects/PackCheck4.jpg","images/Projects/PackCheck2.jpg",/* "images/Projects/PackCheck.gif", */
@@ -519,7 +519,7 @@ document.getElementById('Utablia').addEventListener('click', function(event) {Sp
   "Utablia",
   "Developer/Designer",
   "Physical - Unity - C# - Reactivision",
-  "As a context project for HKU, we were tasked with creating an experience that could stand on the <a href='https://sencity.nl/' target='_blank' class='pLink'>Sencity Festival</a>, a festival for the deaf and hard of hearing. We designed a table where people could draw different environments, to which the animals on the table would react. We kept in mind that the interaction of the festival-goers would be very short. The result of this is that the experience is easy to understand from the start, we wanted to encourage the festival-goers to try different things and experiment with the table, while trying to reach goals on the table. <br> Although it wasn't expected from HKU, we managed to stand on Sencity, and I was pleased to see the festival-goers were experiencing the type of interaction we designed the table for, it got strangers talking with each other, and connected deaf and hearing people. <br> This project took about 5 months, but due to complications I only had about 3 months to work on it, I was in charge of all the technology involved in the table. The program runs in Unity with the help of reacTIVision. For the hardware I reused the beamer with infrared cameras from a reactable, which is how we tracked the pawns people could use for drawing. <br><br><br>",
+  "Utablia is a project made for a client. We were tasked with creating an experience that could stand on the <a href='https://sencity.nl/' target='_blank' class='pLink'>Sencity Festival</a>, a festival for the deaf and hard of hearing. With the goal of lowering the barrier for people to communicate. Specifically between deaf and non-deaf people. <br> There were several challenges with this project. How would we allow people to speak with each other if they didn’t know sign language, how do we facilitate a comfortable environment for people to communicate, how do we encourage them to even start communicating, and how can all of this be done within the expected time that the end user would spend at the experience (3 minutes).<br>In the end we designed a table where people could draw different environments, to which the animals on the table would react. The experience is easy to understand from the start, and due to the grabbable pawns and the table that reacted quickly, users were compelled to start experimenting. <br> This project took about 5 months, I was in charge of all the technology involved in the table. The program runs in Unity with the help of reacTIVision. For the hardware I reused the beamer with infrared cameras from a reactable, which is how we tracked the pawns used for drawing. <br><br><br>",
   ["images/Projects/Utablia1.jpg","images/Projects/Utablia2.jpg","images/Projects/Utablia.webm","images/Projects/Utablia4.jpg"],
 );});
 
@@ -527,7 +527,7 @@ document.getElementById('SurfnTurf').addEventListener('click', function(event) {
   "Surf 'n Turf",
   "Developer/Designer",
   "Unity - C#",
-  "Surf 'n Turf is an upcoming 3D platformer, <a href='https://store.steampowered.com/app/3514850/Surf_n_Turf/' target='_blank' class='pLink'>which will be coming to Steam</a>.<br>This project was my graduation project. I am fully responsible for the design and coding for the movement. My goal was to make movement that evokes nostalgia of platformers from the 5th generation consoles, yet also granting the player complex and creative ways to solve platforming problems. <br>The game has not yet been released, but has received high praise from playtesters and teachers from HKU.<br><br><br>",
+  "Surf 'n Turf is a 3D platformer. <br>This project was my graduation project. I am fully responsible for the design and coding for the movement. My goal was to make movement that evokes nostalgia of platformers from the 5th generation consoles, yet also granting the player complex and creative ways to solve platforming problems. <br>The game has not yet been released, but has received high praise from playtesters and teachers from HKU.<br><br><br>",
   ["images/Projects/SurfnTurf1.png","images/Projects/SurfnTurf2.jpg","images/Projects/SurfnTurf.webm","images/Projects/SurfnTurf3.jpg"],
 );});
 
@@ -536,7 +536,7 @@ document.getElementById('Petten').addEventListener('click', function(event) {Spa
   "De Dijk Petten",
   "Developer",
   "Unity - C# - Physical - YIPP",
-  "The biggest project I worked on during my internship at <a href='https://yipp.nl/projects/163-experience_center_petten/?lang=nl'target='_blank' class='pLink'>YIPP</a>. The project consisted of two beamers projecting at an angle inside a tunnel. For this project to work, I made a calibration system to calibrate the image in person, since it's impossible to account for the physical angle of the beamer. There are also some more features to make sure the projection looks extremely good, as if you're looking at an lcd screen, like a perfect fade between the two projections at the top.<br>The project runs a video that can be scrubbed by the user using a large wheel.<br>During this project, I tested and improved the system on location.<br><br><br>",
+  "The biggest project I worked on during my time at <a href='https://yipp.nl/projects/163-experience_center_petten/?lang=nl'target='_blank' class='pLink'>YIPP</a>. The project consisted of two projectors projecting (who'd have known they could do that!) at an angle inside a tunnel. For this project to work, I made a calibration system to be able to align the image in person, since it's impossible to account for the physical angle of the projector beforehand. Additionally, I included features to make sure the projection looks extremely good, as if you're looking at an lcd screen, with a perfect fade between the two projections at the top.<br>The project runs a video that can be scrubbed by the user using a large wheel.<br>During this project, I tested and improved the system on location.<br><br><br>",
   ["images/Projects/Petten1.png","images/Projects/Petten2.png","images/Projects/Petten.webm","images/Projects/Petten3.png"],
 );});
 
@@ -545,7 +545,7 @@ document.getElementById('Waddencentrum').addEventListener('click', function(even
   "Microscope Waddencentrum",
   "Developer",
   "Unity - C# - Physical - RFID - YIPP" ,
-  "This project was made during my internship at <a href='https://yipp.nl/projects/164-wereld_erfgoedcentrum_waddenzee/'target='_blank' class='pLink'>YIPP</a>. I had to make a microscope that zoomed in on cells when turning a knob, and when rotating the knob the other way, it would show an animation about what the user is looking at.<br>Since a microscope uses two eyes, I had the chance to make some 3D effects withing the animations, making the experience just a little more entertaining. This project is installed at <a href='https://ontdekwec.nl/' target='_blank' class='pLink'>waddencentrum Pieterburen</a><br>During this project, I presented prototypes of the product, and tested it with the client.<br><br><br>",
+  "This project was made during my internship at <a href='https://yipp.nl/projects/164-wereld_erfgoedcentrum_waddenzee/'target='_blank' class='pLink'>YIPP</a>. I had to make a microscope that zoomed in on cells when turning a knob, and when rotating the knob the other way, it would show an animation about what the user is looking at.<br>Since a microscope uses two eyes, I had the chance to make some 3D effects within the animations, making the experience just a little more entertaining. This project is installed at <a href='https://ontdekwec.nl/' target='_blank' class='pLink'>waddencentrum Pieterburen</a><br>During this project, I presented prototypes of the product, and tested it with the client.<br><br><br>",
   ["images/Projects/WaddenCentrum1.png","images/Projects/WaddenCentrum2.png","images/Projects/WaddenCentrum4.png","images/Projects/WaddenCentrum3.png"],
 );});
 
@@ -554,7 +554,7 @@ document.getElementById('WordSoup').addEventListener('click', function(event) {S
   "Word Soup",
   "Developer/Designer",
   "Unity - C# - Physical - YIPP",
-  "Bol Botsing was a side project I made during the free time I had during my internship at YIPP. In the moments where I was waiting for feedback from clients or waiting on assets.<br>The game was designed to be played on a large touchscreen at YIPP. This gave me an opportunity to get accustomed to the way YIPP handles touchscreens. Since I realized the developers at YIPP were very competitive, I made a game where each player needs to make the largest (correct) word. They do this by dragging tiles to their side, meaning you are also able to steal tiles from others.<br>The people at YIPP had a great time playing this game. It was a received well.<br><br><br>",
+  "Bol Botsing was a side project I made during the free time I had during my internship at YIPP. Made in the moments where I was waiting for feedback from clients or waiting on assets.<br>The game was designed to be played on a large touchscreen at YIPP. This gave me an opportunity to get accustomed to the way YIPP handles touchscreens. Personal research had shown me that the developers at YIPP were very competitive, so I made a game where each player needs to make the largest (correct) word. They do this by dragging tiles to their side, meaning you are also able to steal tiles from others.<br>The people at YIPP had a great time playing this game. It was a received well.<br><br><br>",
   ["images/Projects/WordSoup1.png","images/Projects/WordSoup2.png","images/Projects/WordSoup.webm","images/Projects/WordSoup3.png"],
 );});
 
@@ -563,7 +563,7 @@ document.getElementById('Bol Botsing').addEventListener('click', function(event)
   "Bol Botsing",
   "Developer/Designer",
   "Unity - C# - Physical - RFID - YIPP",
-  "Bol Botsing was a project I made at the start of my internship at YIPP.<br>I was tasked to make an interactive installation for kids visiting YIPP during the <a href='https://weekendvandewetenschap.nl/' target='_blank' class='pLink'>weekend of science</a>, within a month.<br>What I came up with was a platform fighthing game where the players could choose their own moveset.<br>Each player has 4 buttons, two are used to walk left and right, the other two can be 'reprogrammed' by fitting cards in the slots behind the buttons.<br>I achieved this by using rfid readers in the controllers and rfid tags in the cards.<br>All controllers were designed and made by me.<br><br><br>",
+  "Bol Botsing was the first project I made during my time at YIPP.<br>I was tasked to make an interactive installation for kids visiting YIPP during the <a href='https://weekendvandewetenschap.nl/' target='_blank' class='pLink'>weekend of science</a>, within a month.<br>What I designed was a platform fighthing game where the players could choose their own moveset.<br>Each player has 4 buttons, two are used to walk left and right, the other two can be 'reprogrammed' by fitting cards in the slots behind the buttons.<br>This design was created for children to get a small, easy to understand, and primarily fun experience grasping what it would mean to make games. This project had to compete with the most fun projects YIPP had made, which were also being shown the same day. Because of this, the biggest focus was how fun the game would be, which ended up completely swallowing all the attention of the visitors, becoming the most popular game there that day. <br>I achieved this by using rfid readers in the controllers and rfid tags in the cards.<br>All controllers were designed and made by me.<br><br><br>",
   ["images/Projects/BolBotsing3.png","images/Projects/BolBotsing4.webm","images/Projects/BolBotsing.webm","images/Projects/BolBotsing2.png"],
 );});
 
@@ -572,6 +572,6 @@ document.getElementById('Cubed³').addEventListener('click', function(event) {Sp
   "Cubed³",
   "Developer/Designer",
   "Unity - C# - Physical - Arduino - ESP32",
-  "Cubed³ are a prototype of virtual pet toys that are designed to interact with each other. Each cube contains a character, and placing the cubes next to each other makes it possible for the characters to visit each other.<br>For this project, I wrote a complex AI, where characters can pass objects and perform actions with each other, even for items and actions that haven't been created yet. With no need to rewrite past code, ensuring future expansions run smoothly with older models.<br>For this, I made physical prototypes using esp32 to connect the cubes to Unity.<br><br><br>",
+  "Cubed³ is a prototype project  of virtual pet toys that are designed to interact with each other. Each cube contains a character, and placing the cubes next to each other makes it possible for the characters to visit each other.<br>For this project, I wrote a complex AI, where characters can pass objects and perform actions with each other, even for items and actions that haven't been created yet. With no need to rewrite past code, ensuring future expansions run smoothly with older models.<br>For this, I made physical prototypes using esp32 to connect the cubes to Unity.<br><br><br>",
   ["images/Projects/Cubed1.webm","images/Projects/Cubed4.jpg","images/Projects/Cubed2.jpg", "images/Projects/Cubed3.webm"],
 );});
