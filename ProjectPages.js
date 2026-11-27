@@ -484,7 +484,7 @@ document.getElementById('Whole').addEventListener('click', function(event) {Spaw
   "The (W)hole",
   "Developer/Designer/Writer",
   "C# - Unity",
-  "The (W)hole was a school project in the first year of my study. It took several weeks, with a group of 3 artists, and 3 designers, where I was one of the designers. <br> Although this was when I wanted to focus on development, a lot of the development has to be credited to Pim van Wieren. I worked on the dialogue system and the movement. I was also in charge of the writing. Where we did the overall story as a group, I wrote all of the dialogue (and made the sounds), and designed the puzzles that correspond with them.",
+  "The (W)hole was a school project in the first year of my study. It took several weeks, with a group of 3 artists, and 3 designers, where I was one of the designers. <br> I worked on the dialogue system and the movement. I was also in charge of the writing. Where we did the overall story as a group, I wrote all of the dialogue (and made the sounds), and designed the puzzles that correspond with them.",
   ["images/Projects/Whole1.jpg","images/Projects/Whole3.jpg","images/Projects/Whole.webm","images/Projects/Whole4.jpg"],
   "https://aronbg.itch.io/hole",
   "Go to game"
@@ -573,5 +573,13 @@ document.getElementById('Cubed³').addEventListener('click', function(event) {Sp
   "Developer/Designer",
   "Unity - C# - Physical - Arduino - ESP32",
   "Cubed³ is a prototype project  of virtual pet toys that are designed to interact with each other. Each cube contains a character, and placing the cubes next to each other makes it possible for the characters to visit each other.<br>For this project, I wrote a complex AI, where characters can pass objects and perform actions with each other, even for items and actions that haven't been created yet. With no need to rewrite past code, ensuring future expansions run smoothly with older models.<br>For this, I made physical prototypes using esp32 to connect the cubes to Unity.<br><br><br>",
+  ["images/Projects/Cubed1.webm","images/Projects/Cubed4.jpg","images/Projects/Cubed2.jpg", "images/Projects/Cubed3.webm"],
+);});
+
+document.getElementById('3Dto2DTool').addEventListener('click', function(event) {SpawnPage(
+  "3D-to-2D Tool",
+  "Developer/Designer",
+  "Unity - C# - Tool",
+  "In conversation with other designers, I heard several people using 3D models to display as part of the UI elements. I thought this was an unneccesarily inefficient way of handling such UI. For this I built a simple tool, where users could upload their 3D models, add lighting, and position or even play animations. These models would then be exported as an image (or sprite sheet) to be used in their game. <br> Sadly, due to 3D files formatting changing all the time, conflicting with imports, the tool is no longer available.",
   ["images/Projects/Cubed1.webm","images/Projects/Cubed4.jpg","images/Projects/Cubed2.jpg", "images/Projects/Cubed3.webm"],
 );});
