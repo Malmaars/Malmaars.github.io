@@ -421,7 +421,8 @@ preload(
    "images/Projects/SurfnTurf1.png","images/Projects/SurfnTurf2.jpg","images/Projects/SurfnTurf3.jpg",
    "images/Projects/WordSoup1.png","images/Projects/WordSoup2.png","images/Projects/WordSoup3.png",
    "images/Projects/BolBotsing3.png","images/Projects/BolBotsing2.png",
-   "images/Projects/Cubed2.jpg", "images/Projects/Cubed4.jpg", "images/Projects/Cubed5.png"
+   "images/Projects/Cubed2.jpg", "images/Projects/Cubed4.jpg", "images/Projects/Cubed5.png",
+   "images/Projects/Croffee.webm", "images/Projects/Croffee2.webm", "images/Projects/Croffee4.webm", "images/Projects/Croffee5.webm", "images/Projects/Croffeeheader.png", "images/Projects/CroffeeStill1.png", "images/Projects/CroffeeStill2.png" 
 );
 
 
@@ -543,7 +544,7 @@ document.getElementById('Petten').addEventListener('click', function(event) {Spa
 
 document.getElementById('Waddencentrum').addEventListener('click', function(event) {SpawnPage(
   "Microscope Waddencentrum",
-  "Developer",
+  "Developer/UX Designer",
   "Unity - C# - Physical - RFID - YIPP" ,
   "This project was made during my internship at <a href='https://yipp.nl/projects/164-wereld_erfgoedcentrum_waddenzee/'target='_blank' class='pLink'>YIPP</a>. I had to make a microscope that zoomed in on cells when turning a knob, and when rotating the knob the other way, it would show an animation about what the user is looking at.<br>Since a microscope uses two eyes, I had the chance to make some 3D effects within the animations, making the experience just a little more entertaining. This project is installed at <a href='https://ontdekwec.nl/' target='_blank' class='pLink'>waddencentrum Pieterburen</a><br>During this project, I presented prototypes of the product, and tested it with the client.<br><br><br>",
   ["images/Projects/WaddenCentrum1.png","images/Projects/WaddenCentrum2.png","images/Projects/WaddenCentrum4.png","images/Projects/WaddenCentrum3.png"],
@@ -552,7 +553,7 @@ document.getElementById('Waddencentrum').addEventListener('click', function(even
 
 document.getElementById('WordSoup').addEventListener('click', function(event) {SpawnPage(
   "Word Soup",
-  "Developer/Designer",
+  "Developer/Designer/Artist",
   "Unity - C# - Physical - YIPP",
   "Bol Botsing was a side project I made during the free time I had during my internship at YIPP. Made in the moments where I was waiting for feedback from clients or waiting on assets.<br>The game was designed to be played on a large touchscreen at YIPP. This gave me an opportunity to get accustomed to the way YIPP handles touchscreens. Personal research had shown me that the developers at YIPP were very competitive, so I made a game where each player needs to make the largest (correct) word. They do this by dragging tiles to their side, meaning you are also able to steal tiles from others.<br>The people at YIPP had a great time playing this game. It was a received well.<br><br><br>",
   ["images/Projects/WordSoup1.png","images/Projects/WordSoup2.png","images/Projects/WordSoup.webm","images/Projects/WordSoup3.png"],
@@ -561,7 +562,7 @@ document.getElementById('WordSoup').addEventListener('click', function(event) {S
 
 document.getElementById('Bol Botsing').addEventListener('click', function(event) {SpawnPage(
   "Bol Botsing",
-  "Developer/Designer",
+  "Developer/Designer/Artist",
   "Unity - C# - Physical - RFID - YIPP",
   "Bol Botsing was the first project I made during my time at YIPP.<br>I was tasked to make an interactive installation for kids visiting YIPP during the <a href='https://weekendvandewetenschap.nl/' target='_blank' class='pLink'>weekend of science</a>, within a month.<br>What I designed was a platform fighthing game where the players could choose their own moveset.<br>Each player has 4 buttons, two are used to walk left and right, the other two can be 'reprogrammed' by fitting cards in the slots behind the buttons.<br>This design was created for children to get a small, easy to understand, and primarily fun experience grasping what it would mean to make games. This project had to compete with the most fun projects YIPP had made, which were also being shown the same day. Because of this, the biggest focus was how fun the game would be, which ended up completely swallowing all the attention of the visitors, becoming the most popular game there that day. <br>I achieved this by using rfid readers in the controllers and rfid tags in the cards.<br>All controllers were designed and made by me.<br><br><br>",
   ["images/Projects/BolBotsing3.png","images/Projects/BolBotsing4.webm","images/Projects/BolBotsing.webm","images/Projects/BolBotsing2.png"],
@@ -575,11 +576,19 @@ document.getElementById('Cubed³').addEventListener('click', function(event) {Sp
   "Cubed³ is a prototype project  of virtual pet toys that are designed to interact with each other. Each cube contains a character, and placing the cubes next to each other makes it possible for the characters to visit each other.<br>For this project, I wrote a complex AI, where characters can pass objects and perform actions with each other, even for items and actions that haven't been created yet. With no need to rewrite past code, ensuring future expansions run smoothly with older models.<br>For this, I made physical prototypes using esp32 to connect the cubes to Unity.<br><br><br>",
   ["images/Projects/Cubed1.webm","images/Projects/Cubed4.jpg","images/Projects/Cubed2.jpg", "images/Projects/Cubed3.webm"],
 );});
-
+/*
 document.getElementById('3Dto2DTool').addEventListener('click', function(event) {SpawnPage(
   "3D-to-2D Tool",
   "Developer/Designer",
   "Unity - C# - Tool",
   "In conversation with other designers, I heard several people using 3D models to display as part of the UI elements. I thought this was an unneccesarily inefficient way of handling such UI. For this I built a simple tool, where users could upload their 3D models, add lighting, and position or even play animations. These models would then be exported as an image (or sprite sheet) to be used in their game. <br> Sadly, due to 3D files formatting changing all the time, conflicting with imports, the tool is no longer available.",
   ["images/Projects/Cubed1.webm","images/Projects/Cubed4.jpg","images/Projects/Cubed2.jpg", "images/Projects/Cubed3.webm"],
+);});
+*/
+document.getElementById('Croffee').addEventListener('click', function(event) {SpawnPage(
+  "Croffee",
+  "Developer/Designer/Artist",
+  "Playdate - Lua - Physical",
+  "A small ongoing project for the Playdate (a handheld console made by Panic). The project is written entirely in Lua, and is written from the ground up, except for some basic functions provided, like rendering sprites. <br>Given I have a passion for coffee, I really wanted to make a game about coffee for a while. The crank on the Playdate provided the perfect means to give one, since a lot of the process in making coffee is oddly rotary.<br>All design, code, and spritework are made by me.<br> This game is still in active development.",
+  ["images/Projects/Croffee.webm","images/Projects/Croffee4.webm","images/Projects/Croffee2.webm", "images/Projects/Croffee5.webm"],
 );});
