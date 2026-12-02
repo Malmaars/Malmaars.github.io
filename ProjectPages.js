@@ -98,10 +98,10 @@ async function SpawnHorizontalPage(title, roles, disciplines, description, image
   currentPopUp.appendChild(closeButton);
   closeButton.addEventListener('click',DeletePopUp);
 
-  let img;
     //2: calculate the width of the image side
     for (let i = 0; i < images.length; i++){
       var fileExt = images[i].substr(images[i].lastIndexOf('.') + 1);
+      let img;
               
         if (fileExt == "webm") {
           console.log("creating video");
@@ -110,24 +110,27 @@ async function SpawnHorizontalPage(title, roles, disciplines, description, image
           img.muted = true;
           img.loop = true;
           img.playsInline = true;
+          img.src = images[i];
            if(i == 0){
           img.onloadedmetadata = function () {
             //calculatePopupHeight(img.videoWidth, img.videoHeight);
-            SpawnHorizontalPopUp(img, popUpImageParent, popUpTextParent);
+            SpawnHorizontalPopUp(img, popUpImageParent, popUpTextParent, true);
             };
           }
         } 
         else {
+            console.log("creating image")
           img = document.createElement('img');
+          img.src = images[i];
             if(i == 0){
             img.onload = function () {
               //calculatePopupHeight(img.naturalWidth, img.naturalHeight);
-              SpawnHorizontalPopUp(img, popUpImageParent, popUpTextParent);
+              SpawnHorizontalPopUp(img, popUpImageParent, popUpTextParent, false);
             };
           }
         }
 
-        img.src = images[i];
+        
         popUpImageParent.appendChild(img);
     }
 }
@@ -145,10 +148,18 @@ function calculatePopupHeight(imgWidth, imgHeight) {
   }
 }
 
-async function SpawnHorizontalPopUp(img, popUpImageParent, popUpTextParent){
+async function SpawnHorizontalPopUp(img, popUpImageParent, popUpTextParent, video){
 
-  var imgWidth = img.naturalWidth;
-  var imgHeight = img.naturalHeight;
+    var imgWidth = 0;
+    var imgHeight = 0;
+  if(video == false){
+    imgWidth = img.naturalWidth;
+    imgHeight = img.naturalHeight;
+  }
+  else{
+    imgWidth = img.videoWidth;
+    imgHeight = img.videoHeight;    
+  }
 
   //3: get the ratio of the images
   var imgRatio = imgWidth / imgHeight;
@@ -162,6 +173,7 @@ async function SpawnHorizontalPopUp(img, popUpImageParent, popUpTextParent){
 
   else{
     var newHeight = 460.6875; 
+  console.log("something went wrong with the images");  
   }
 
   //5: set the height of the popup to 2x the image height 
@@ -257,11 +269,11 @@ async function SpawnVerticalPage(title, roles, disciplines, description, images,
   currentPopUp.appendChild(closeButton);
   closeButton.addEventListener('click',DeletePopUp);
 
-  let img;
   
     //2: calculate the width of the image side
     for (let i = 0; i < images.length; i++){
       var fileExt = images[i].substr(images[i].lastIndexOf('.') + 1);
+      let img;
       
       if (fileExt == "webm") {
         console.log("creating video");
@@ -274,7 +286,7 @@ async function SpawnVerticalPage(title, roles, disciplines, description, images,
 
         img.onloadedmetadata = function () {
          // calculatePopupHeight(img.videoWidth, img.videoHeight);
-      SpawnVerticalPopUp(img, popUpImageParent, popUpTextParent);
+          SpawnVerticalPopUp(img, popUpImageParent, popUpTextParent, true);
         };
       }
       } else {
@@ -283,8 +295,7 @@ async function SpawnVerticalPage(title, roles, disciplines, description, images,
 
         img.onload = function () {
           //calculatePopupHeight(img.naturalWidth, img.naturalHeight);
-          SpawnVerticalPopUp(img, popUpImageParent, popUpTextParent);
-
+          SpawnVerticalPopUp(img, popUpImageParent, popUpTextParent, false);
         };
       }
         
@@ -294,10 +305,18 @@ async function SpawnVerticalPage(title, roles, disciplines, description, images,
   }
 }
 
-async function SpawnVerticalPopUp(img, popUpImageParent, popUpTextParent){
+async function SpawnVerticalPopUp(img, popUpImageParent, popUpTextParent, video){
 
-  var imgWidth = img.naturalWidth;
-  var imgHeight = img.naturalHeight;
+    var imgWidth = 0;
+    var imgHeight = 0;
+  if(video == false){
+    imgWidth = img.naturalWidth;
+    imgHeight = img.naturalHeight;
+  }
+  else{
+    imgWidth = img.videoWidth;
+    imgHeight = img.videoHeight;    
+  }
 
   //3: get the ratio of the images
   var imgRatio = imgWidth / imgHeight;
@@ -590,5 +609,5 @@ document.getElementById('Croffee').addEventListener('click', function(event) {Sp
   "Developer/Designer/Artist",
   "Playdate - Lua - Physical",
   "A small ongoing project for the Playdate (a handheld console made by Panic). The project is written entirely in Lua, and is written from the ground up, except for some basic functions provided, like rendering sprites. <br>Given I have a passion for coffee, I really wanted to make a game about coffee for a while. The crank on the Playdate provided the perfect means to give one, since a lot of the process in making coffee is oddly rotary.<br>All design, code, and spritework are made by me.<br> This game is still in active development.",
-  ["images/Projects/Croffee.webm","images/Projects/Croffee4.webm","images/Projects/Croffee2.webm", "images/Projects/Croffee5.webm"],
+  ["images/Projects/Croffee4.png","images/Projects/Croffee.webm","images/Projects/Croffee2.webm", "images/Projects/Croffee5.webm"],
 );});
